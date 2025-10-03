@@ -1,0 +1,51 @@
+Generic Files
+.DS_Store
+.vscode/
+.idea/
+
+------------------
+Node.js / Backend
+------------------
+Dependencies
+backend/node_modules/
+
+Environment Variables
+backend/.env
+backend/*.env
+backend/.env.local
+backend/.env.development.local
+backend/.env.test.local
+backend/.env.production.local
+
+Production build artifacts
+backend/build/
+backend/dist/
+
+Logs
+backend/logs
+backend/.log
+backend/npm-debug.log
+backend/yarn-debug.log*
+backend/yarn-error.log*
+
+------------------
+Flutter / Frontend
+------------------
+Build artifacts
+frontend/build/
+frontend/.dart_tool/
+frontend/.packages
+frontend/.pub-cache/
+
+iOS specific build files
+frontend/ios/Pods/
+frontend/ios/Flutter/App.framework
+frontend/ios/Flutter/engine
+frontend/ios/Flutter/flutter_assets
+frontend/ios/Flutter/Generated.xcconfig
+frontend/ios/Runner/GeneratedPluginRegistrant.h
+frontend/ios/Runner/GeneratedPluginRegistrant.m
+
+IDE files
+frontend/.iml
+frontend/.ipr
